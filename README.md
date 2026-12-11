@@ -1,4 +1,8 @@
 # Masters of Information Systems Highlights  
+
+**Status:** Stopped. Coursework (2024 to 2025) is finished and not maintained.
+Last repository push before this notice: 2025-01-04.
+Earlier commits include virtualenv folders kept for history.
 **Carnegie Mellon University | 16-Month Journey**
 
 This repository showcases my academic and professional growth during the Master's in Information Systems program at Carnegie Mellon University. It includes key courses, projects, and skills with a focus on real-world impact.
